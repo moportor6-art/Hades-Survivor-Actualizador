@@ -1,17 +1,17 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "app_min": "1.0",
-  "notas": "Evolución de las seis armas, guardianes con cofre, cercos y altares con retos.",
+  "notas": "Calidad gráfica en Opciones, habilidades automáticas que no te frenan, Regeneración de Zagreo y balance de todas las zonas.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.2-android.pck",
-      "tam": 1318968,
-      "sha256": "b4f5f52aac5446279e4b495031c8e8bf47e384782d9a2804f74706e1c24ec7cb"
+      "archivo": "capa-1.0.3-android.pck",
+      "tam": 1323648,
+      "sha256": "eb065a04b7d121613c18486cc2b8c7a6e02f430de40c5a1292893c812e45ae02"
     },
     "windows": {
-      "archivo": "capa-1.0.2-windows.pck",
-      "tam": 1318968,
-      "sha256": "b4f5f52aac5446279e4b495031c8e8bf47e384782d9a2804f74706e1c24ec7cb"
+      "archivo": "capa-1.0.3-windows.pck",
+      "tam": 1323648,
+      "sha256": "eb065a04b7d121613c18486cc2b8c7a6e02f430de40c5a1292893c812e45ae02"
     }
   }
 }
