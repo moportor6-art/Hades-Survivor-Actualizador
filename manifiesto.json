@@ -1,17 +1,17 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "app_min": "1.0",
-  "notas": "Efectos nuevos, Discos de obsidiana, Luciérnagas de ámbar, 9 pasivas y el Taller del Artífice en la Casa.",
+  "notas": "Guarda la huida y sal cuando quieras: Continuar huida en el menú. También se guarda sola al minimizar o cerrar.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.5-android.pck",
-      "tam": 3815264,
-      "sha256": "cf8f1feb6bec5bcf1a4eab407c30db6cbee02083ecf30f0938d400a0545a486a"
+      "archivo": "capa-1.0.6-android.pck",
+      "tam": 3829264,
+      "sha256": "2471bae8c85307fc0484f01493b7e5633f297e2637f86b4aad47980d0c5368a2"
     },
     "windows": {
-      "archivo": "capa-1.0.5-windows.pck",
-      "tam": 3815264,
-      "sha256": "8decec0484abc3f03d079fd5f78db667db57b84536b4be57cc9e1a82b80f58a9"
+      "archivo": "capa-1.0.6-windows.pck",
+      "tam": 3829264,
+      "sha256": "d9cf0609e884feede0ef47fd62e88658069d5faf44f4eb151229c520d0714f68"
     }
   }
 }
