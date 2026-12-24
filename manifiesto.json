@@ -1,17 +1,17 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "app_min": "1.0",
-  "notas": "Guarda la huida y sal cuando quieras: Continuar huida en el menú. También se guarda sola al minimizar o cerrar.",
+  "notas": "Gemas y Oscuridad en cada sala, compensación por las que ya limpiaste y más proyectiles al subir de nivel.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.6-android.pck",
-      "tam": 3829264,
-      "sha256": "2471bae8c85307fc0484f01493b7e5633f297e2637f86b4aad47980d0c5368a2"
+      "archivo": "capa-1.0.7-android.pck",
+      "tam": 3832176,
+      "sha256": "4e0f06d0f4c91e0bf6161df987fc1788379030c2391bf547e6d656baecbf8fa6"
     },
     "windows": {
-      "archivo": "capa-1.0.6-windows.pck",
-      "tam": 3829264,
-      "sha256": "d9cf0609e884feede0ef47fd62e88658069d5faf44f4eb151229c520d0714f68"
+      "archivo": "capa-1.0.7-windows.pck",
+      "tam": 3832176,
+      "sha256": "9705a76e236235711221aac4f98ac0f3d459b2093ce28f727818c2232dd3ec37"
     }
   }
 }
