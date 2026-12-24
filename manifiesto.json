@@ -1,17 +1,17 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "app_min": "1.0",
-  "notas": "Calidad gráfica en Opciones, habilidades automáticas que no te frenan, Regeneración de Zagreo y balance de todas las zonas.",
+  "notas": "Tres armas nuevas que pelean solas: Martillo de fragua, Campana de bronce y Ancla encadenada.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.3-android.pck",
-      "tam": 1323648,
-      "sha256": "eb065a04b7d121613c18486cc2b8c7a6e02f430de40c5a1292893c812e45ae02"
+      "archivo": "capa-1.0.4-android.pck",
+      "tam": 3652568,
+      "sha256": "b4112b430aeb966a44a732c40a87b65f37a3c9d971b51fcd454aa07133ce7dc3"
     },
     "windows": {
-      "archivo": "capa-1.0.3-windows.pck",
-      "tam": 1323648,
-      "sha256": "eb065a04b7d121613c18486cc2b8c7a6e02f430de40c5a1292893c812e45ae02"
+      "archivo": "capa-1.0.4-windows.pck",
+      "tam": 3652568,
+      "sha256": "070d534711b09f64be842071331a5756a42169926350abcf989d370b50282bcf"
     }
   }
 }
