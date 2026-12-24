@@ -1,17 +1,17 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "app_min": "1.0",
-  "notas": "Tres armas nuevas que pelean solas: Martillo de fragua, Campana de bronce y Ancla encadenada.",
+  "notas": "Efectos nuevos, Discos de obsidiana, Luciérnagas de ámbar, 9 pasivas y el Taller del Artífice en la Casa.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.4-android.pck",
-      "tam": 3652568,
-      "sha256": "b4112b430aeb966a44a732c40a87b65f37a3c9d971b51fcd454aa07133ce7dc3"
+      "archivo": "capa-1.0.5-android.pck",
+      "tam": 3815264,
+      "sha256": "cf8f1feb6bec5bcf1a4eab407c30db6cbee02083ecf30f0938d400a0545a486a"
     },
     "windows": {
-      "archivo": "capa-1.0.4-windows.pck",
-      "tam": 3652568,
-      "sha256": "070d534711b09f64be842071331a5756a42169926350abcf989d370b50282bcf"
+      "archivo": "capa-1.0.5-windows.pck",
+      "tam": 3815264,
+      "sha256": "8decec0484abc3f03d079fd5f78db667db57b84536b4be57cc9e1a82b80f58a9"
     }
   }
 }
