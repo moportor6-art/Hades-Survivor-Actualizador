@@ -1,17 +1,17 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "app_min": "1.0",
-  "notas": "Gemas y Oscuridad en cada sala, compensación por las que ya limpiaste y más proyectiles al subir de nivel.",
+  "notas": "Evoluciones de las armas vivas, mejoras a lo survivor, Taller en el menú, Editar HUD, Casa fluida y arreglos al morir y al volver al menú.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.7-android.pck",
-      "tam": 3832176,
-      "sha256": "4e0f06d0f4c91e0bf6161df987fc1788379030c2391bf547e6d656baecbf8fa6"
+      "archivo": "capa-1.0.8-android.pck",
+      "tam": 34313644,
+      "sha256": "6c80ccb3a542b8844346f7387c8ac466783676a77d0a2343bf2572e060019346"
     },
     "windows": {
-      "archivo": "capa-1.0.7-windows.pck",
-      "tam": 3832176,
-      "sha256": "9705a76e236235711221aac4f98ac0f3d459b2093ce28f727818c2232dd3ec37"
+      "archivo": "capa-1.0.8-windows.pck",
+      "tam": 34313644,
+      "sha256": "ed9a796582d385cafed3ff30c17dc17d38177c5fedb2f0a70f3718ae9e3638a7"
     }
   }
 }
