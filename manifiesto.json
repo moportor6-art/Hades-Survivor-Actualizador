@@ -1,17 +1,6 @@
 {
-  "version": "0.2",
-  "app_min": "0.1",
-  "notas": "Bendiciones de Zeus, Atenea, Poseidón y Ares. Lanzamiento, Furia y Llamada. Los enemigos cambian de habilidades en cada huida. La espada ahora es manual: tiene su botón y apunta sola al más cercano.",
-  "capas": {
-    "android": {
-      "archivo": "capa-0.2-android.pck",
-      "tam": 33641572,
-      "sha256": "6fd5097a1f83928e2dd6cd09e6ac001a8afeb321d57f6736f2fb6e5dbe448680"
-    },
-    "windows": {
-      "archivo": "capa-0.2-windows.pck",
-      "tam": 33641572,
-      "sha256": "4056a9ca98a716cea8011e6053107c0422d6a293e5ff8b2f1a02a4f08b03f557"
-    }
-  }
+  "version": "0.3",
+  "app_min": "0.3",
+  "notas": "Megara, Alecto y Tisífone. Sísifo, minijefes, élites con armadura y escenas con voz original. Icono nuevo.",
+  "capas": {}
 }
