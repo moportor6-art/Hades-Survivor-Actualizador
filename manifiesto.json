@@ -1,6 +1,17 @@
 {
-  "version": "1.0",
+  "version": "1.0.1",
   "app_min": "1.0",
-  "notas": "Hades 1 completo: Casa de Hades, Asfódelos, Elíseo, Estigia y Hades. Los nueve dioses, Caos, duales, aspectos, compañeros, profecías, Pacto de Castigo, historia y final.",
-  "capas": {}
+  "notas": "9 pasivas nuevas (regeneración, escudo, llamas y más), objetos en el suelo, desterrar o saltar opciones y resumen del daño.",
+  "capas": {
+    "android": {
+      "archivo": "capa-1.0.1-android.pck",
+      "tam": 955112,
+      "sha256": "19a6a8ed9d6166a2574864b1151025fae266481a037e859d4d753292be7ef71a"
+    },
+    "windows": {
+      "archivo": "capa-1.0.1-windows.pck",
+      "tam": 955112,
+      "sha256": "19a6a8ed9d6166a2574864b1151025fae266481a037e859d4d753292be7ef71a"
+    }
+  }
 }
