@@ -1,17 +1,17 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "app_min": "1.0",
-  "notas": "Enemigos y jefes mucho más fluidos (paquete opcional de unos 330 MB, una vez), gestos de la Casa y personajes que ya no se congelan al hablar.",
+  "notas": "Trampas de dardos con grifos, cadenas de encargos con premio grande, tres objetos nuevos para el cinturón, ataques originales de Asterio, Hades y las lanzas, cabezas de Hidra de cuatro colores y minijefe sátiro propio.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.11-android.pck",
-      "tam": 34547820,
-      "sha256": "544bf51a4e6887d5354f3981be4759f3ba97373d64fb10e3c1518d8ff69f8fa3"
+      "archivo": "capa-1.0.12-android.pck",
+      "tam": 37934332,
+      "sha256": "02c9296e1c80f026d0aa1216ebbffa4cddd3e4034f9bdec0e93d429898d817b9"
     },
     "windows": {
-      "archivo": "capa-1.0.11-windows.pck",
-      "tam": 34547820,
-      "sha256": "bcbeebb0fe0c25b8c375528fcde085949b1c4269d625bce9846f0110b39e7662"
+      "archivo": "capa-1.0.12-windows.pck",
+      "tam": 37934332,
+      "sha256": "1beea634b8c7277cb27505d2b8725b382d02ba1866093ddc33f069238d2333f9"
     }
   }
 }
