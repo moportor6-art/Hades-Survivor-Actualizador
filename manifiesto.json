@@ -1,17 +1,17 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "app_min": "1.0",
-  "notas": "El dash y todo el movimiento original de Zagreo, tajos de cada dios, ocho pruebas, modo sin fin, trueque, fogón, trofeos, pilares que se derriban, Opciones por pestañas y balance de jefes. Al abrir se bajan las animaciones por partes, una sola vez.",
+  "notas": "El editor de HUD guarda bien. Flechas en el suelo hacia misiones y premios, encargos con recompensa, botón AUTO que aprende solo buscando fusiones y cinturón de comida que se usa solo.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.9-android.pck",
-      "tam": 34521468,
-      "sha256": "181408eace19c82fbb81e83b9e6f8cd71551074a0a81694adc175cdaf5915d8d"
+      "archivo": "capa-1.0.10-android.pck",
+      "tam": 34542380,
+      "sha256": "529368ed5a5076d79e73decea4c5db69c3b11a2f5953be328dbec5e6dcf340f4"
     },
     "windows": {
-      "archivo": "capa-1.0.9-windows.pck",
-      "tam": 34521468,
-      "sha256": "f8b7d18797d2043131f07f4a991d833ddb6d0cef6bba0103373f31b53f577752"
+      "archivo": "capa-1.0.10-windows.pck",
+      "tam": 34542380,
+      "sha256": "7dd2eab33ce16410977b37cc49ec02ef34085d44de4056f6783a82ec1427994f"
     }
   }
 }
