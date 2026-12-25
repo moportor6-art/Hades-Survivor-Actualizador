@@ -1,17 +1,17 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "app_min": "1.0",
-  "notas": "El editor de HUD guarda bien. Flechas en el suelo hacia misiones y premios, encargos con recompensa, botón AUTO que aprende solo buscando fusiones y cinturón de comida que se usa solo.",
+  "notas": "Enemigos y jefes mucho más fluidos (paquete opcional de unos 330 MB, una vez), gestos de la Casa y personajes que ya no se congelan al hablar.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.10-android.pck",
-      "tam": 34542380,
-      "sha256": "529368ed5a5076d79e73decea4c5db69c3b11a2f5953be328dbec5e6dcf340f4"
+      "archivo": "capa-1.0.11-android.pck",
+      "tam": 34547820,
+      "sha256": "544bf51a4e6887d5354f3981be4759f3ba97373d64fb10e3c1518d8ff69f8fa3"
     },
     "windows": {
-      "archivo": "capa-1.0.10-windows.pck",
-      "tam": 34542380,
-      "sha256": "7dd2eab33ce16410977b37cc49ec02ef34085d44de4056f6783a82ec1427994f"
+      "archivo": "capa-1.0.11-windows.pck",
+      "tam": 34547820,
+      "sha256": "bcbeebb0fe0c25b8c375528fcde085949b1c4269d625bce9846f0110b39e7662"
     }
   }
 }
