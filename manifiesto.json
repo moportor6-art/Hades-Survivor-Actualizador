@@ -1,17 +1,17 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "app_min": "1.0",
-  "notas": "Evoluciones de las armas vivas, mejoras a lo survivor, Taller en el menú, Editar HUD, Casa fluida y arreglos al morir y al volver al menú.",
+  "notas": "El dash y todo el movimiento original de Zagreo, tajos de cada dios, ocho pruebas, modo sin fin, trueque, fogón, trofeos, pilares que se derriban, Opciones por pestañas y balance de jefes. Al abrir se bajan las animaciones por partes, una sola vez.",
   "capas": {
     "android": {
-      "archivo": "capa-1.0.8-android.pck",
-      "tam": 34313644,
-      "sha256": "6c80ccb3a542b8844346f7387c8ac466783676a77d0a2343bf2572e060019346"
+      "archivo": "capa-1.0.9-android.pck",
+      "tam": 34521468,
+      "sha256": "181408eace19c82fbb81e83b9e6f8cd71551074a0a81694adc175cdaf5915d8d"
     },
     "windows": {
-      "archivo": "capa-1.0.8-windows.pck",
-      "tam": 34313644,
-      "sha256": "ed9a796582d385cafed3ff30c17dc17d38177c5fedb2f0a70f3718ae9e3638a7"
+      "archivo": "capa-1.0.9-windows.pck",
+      "tam": 34521468,
+      "sha256": "f8b7d18797d2043131f07f4a991d833ddb6d0cef6bba0103373f31b53f577752"
     }
   }
 }
